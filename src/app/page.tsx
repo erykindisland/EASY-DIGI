@@ -1,66 +1,40 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="container flex-col items-center justify-center animate-fade-in" style={{ minHeight: "100vh", display: "flex", paddingTop: "4rem", paddingBottom: "4rem" }}>
+      <header className="text-center mb-4">
+        <h1 className="gradient-text" style={{ fontSize: "3.5rem", fontWeight: "800", marginBottom: "1rem" }}>
+          EASY DIGI
+        </h1>
+        <p style={{ fontSize: "1.25rem", color: "var(--foreground)", opacity: 0.8, maxWidth: "700px", margin: "0 auto", lineHeight: "1.8" }}>
+          Pusat ekosistem berkinerja tinggi untuk mengelola seluruh produk digital Anda dalam satu arsitektur terpadu. Sangat cepat, modern, dan dirancang mutlak untuk menduduki peringkat atas mesin pencari konvensional serta menaklukkan teknologi Artificial Intelligence.
+        </p>
+      </header>
+
+      <section className="glass-panel text-center mt-4" style={{ width: "100%", maxWidth: "800px" }}>
+        <h2 style={{ fontSize: "1.8rem", marginBottom: "1.5rem" }}>Arsitektur Bisnis Digital Terpusat</h2>
+        <div className="feature-grid">
+          <div className="feature-card">
+            <h3>⚡ Lightning Fast</h3>
+            <p style={{ fontSize: "0.9rem", marginTop: "0.5rem", opacity: 0.8 }}>Waktu muat instan untuk memastikan konversi tinggi di semua perangkat.</p>
+          </div>
+          <div className="feature-card">
+            <h3>🤖 AI & SEO Ready</h3>
+            <p style={{ fontSize: "0.9rem", marginTop: "0.5rem", opacity: 0.8 }}>Siap diindeks secara mutlak oleh AI search engines dan Google.</p>
+          </div>
+          <div className="feature-card">
+            <h3>🌐 Multi-Tenant Subdomain</h3>
+            <p style={{ fontSize: "0.9rem", marginTop: "0.5rem", opacity: 0.8 }}>Secara otomatis mengerahkan produk ke "rumah kecil" subdomain independen.</p>
+          </div>
+          <div className="feature-card">
+            <h3>📱 Fluid & Mobile First</h3>
+            <p style={{ fontSize: "0.9rem", marginTop: "0.5rem", opacity: 0.8 }}>Aksesibilitas prima dari smartphone hingga desktop ultra-wide.</p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+      
+      <footer style={{ marginTop: "4rem", opacity: 0.6, fontSize: "0.9rem" }}>
+        <p>&copy; {new Date().getFullYear()} EASY DIGI. Infrastruktur Pusat Produk Digital Terskalakan.</p>
+      </footer>
+    </main>
   );
 }
